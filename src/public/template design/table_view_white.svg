@@ -1,0 +1,15 @@
+<svg width="17" height="16" viewBox="0 0 17 16" fill="none" xmlns="http://www.w3.org/2000/svg">
+<path d="M0 1.73828C0 0.778255 0.778255 0 1.73828 0H15.123C16.0831 0 16.8613 0.778255 16.8613 1.73828V3.12891H0V1.73828Z" fill="white"/>
+<rect x="0.171875" y="3.82422" width="3.30273" height="3.47656" fill="white"/>
+<rect x="0.171875" y="7.99609" width="3.30273" height="3.47656" fill="white"/>
+<path d="M0.171875 12.168H3.47461V15.6445H1.91016C0.95013 15.6445 0.171875 14.8663 0.171875 13.9062V12.168Z" fill="white"/>
+<rect x="4.69531" y="3.82422" width="3.30273" height="3.47656" fill="white"/>
+<rect x="4.69531" y="7.99609" width="3.30273" height="3.47656" fill="white"/>
+<rect x="4.69531" y="12.168" width="3.30273" height="3.47656" fill="white"/>
+<rect x="9.03906" y="3.82422" width="3.30273" height="3.47656" fill="white"/>
+<rect x="9.03906" y="7.99609" width="3.30273" height="3.47656" fill="white"/>
+<rect x="9.03906" y="12.168" width="3.30273" height="3.47656" fill="white"/>
+<rect x="13.5625" y="3.82422" width="3.30273" height="3.47656" fill="white"/>
+<rect x="13.5625" y="7.99609" width="3.30273" height="3.47656" fill="white"/>
+<path d="M13.5625 12.168H16.8652V13.9062C16.8652 14.8663 16.087 15.6445 15.127 15.6445H13.5625V12.168Z" fill="white"/>
+</svg>

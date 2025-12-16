@@ -1,0 +1,674 @@
+/*dynamic form css */
+.dynamicFormsContainer {
+  max-width: 600px;
+  margin: 0 auto;
+  padding: 20px;
+  font-family: Arial, sans-serif;
+}
+
+.formsection {
+  margin-bottom: 20px;
+}
+
+.formgroup {
+  margin-bottom: 15px;
+}
+
+.formgroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: bold;
+}
+
+.formgroup input,
+.formgroup select {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+}
+
+.navigationbuttons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 20px;
+}
+
+.navigationbuttonsclose {
+  justify-content: space-between;
+  margin-top: -30px;
+  margin-left: 84vh;
+}
+.navigationbuttons button {
+  padding: 8px 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.navigationbuttonsclose button {
+  padding: 8px 16px;
+  background-color: #4CAF50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.navigationbuttons button:hover {
+  background-color: #45a049;
+}
+
+.progressIndicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 16px 0;
+  
+}
+
+.progressDot {
+  display: inline-block;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  background-color: #ccc; /* Grey for inactive */
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+.progressDot.active {
+  background-color: #2196F3; /* Blue for current */
+  transform: scale(1.2);
+}
+
+.progressDot.completed {
+  background-color: #4CAF50; /* Green for completed */
+}
+
+.separator {
+  display: inline-block;
+  width: 20px;
+  height: 2px;
+  background-color: #ccc; /* Grey for inactive */
+}
+
+.separator.completed {
+  background-color: #4CAF50; /* Green for completed */
+}
+
+/* Optional hover effects */
+.progressDot:hover:not(.active):not(.completed) {
+  background-color: #90CAF9; /* Light blue on hover */
+}
+
+/*Dynamic teamplate */
+
+.modalOverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+}
+
+.modalContainer {
+  background-color: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  width: 450px;
+  max-width: 90%;
+  padding: 24px;
+  position: relative;
+}
+
+.closeButton {
+  position: absolute;
+  top: 16px;
+  right: 16px;
+  background: none;
+  border: none;
+  font-size: 24px;
+  cursor: pointer;
+  color: #666;
+}
+
+.modalTitle {
+  margin-top: 0;
+  margin-bottom: 24px;
+  color: #333;
+  font-size: 20px;
+}
+
+.formGroup {
+  margin-bottom: 20px;
+}
+
+.inputLabel {
+  display: block;
+  margin-bottom: 8px;
+  font-weight: 500;
+  color: #444;
+}
+
+.textInput {
+  width: calc(100% - 24px);
+  max-width: 500px; 
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  transition: border-color 0.3s;
+  box-sizing: border-box; 
+}
+
+.textInput:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.comboBox {
+  width: 100%;
+  padding: 10px 12px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  font-size: 14px;
+  background-color: white;
+  appearance: none;
+  background-image: url("data:image/svg+xml;charset=US-ASCII,%3Csvg%20xmlns%3D%22http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%22%20width%3D%22292.4%22%20height%3D%22292.4%22%3E%3Cpath%20fill%3D%22%23333%22%20d%3D%22M287%2069.4a17.6%2017.6%200%200%200-13-5.4H18.4c-5%200-9.3%201.8-12.9%205.4A17.6%2017.6%200%200%200%200%2082.2c0%205%201.8%209.3%205.4%2012.9l128%20127.9c3.6%203.6%207.8%205.4%2012.8%205.4s9.2-1.8%2012.8-5.4L287%2095c3.5-3.5%205.4-7.8%205.4-12.8%200-5-1.9-9.2-5.5-12.8z%22%2F%3E%3C%2Fsvg%3E");
+  background-repeat: no-repeat;
+  background-position: right 10px center;
+  background-size: 12px auto;
+}
+
+.comboBox:focus {
+  outline: none;
+  border-color: #4a90e2;
+}
+
+.loading {
+  padding: 10px;
+  color: #666;
+  font-style: italic;
+}
+
+.buttonGroup {
+  display: flex;
+  justify-content: flex-end;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.cancelButton {
+  padding: 10px 16px;
+  background-color: #f5f5f5;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  color: #333;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.cancelButton:hover {
+  background-color: #eaeaea;
+}
+
+.submitButton {
+  padding: 10px 16px;
+  background-color: #4a90e2;
+  border: none;
+  border-radius: 4px;
+  color: white;
+  cursor: pointer;
+  transition: all 0.3s;
+}
+
+.submitButton:hover {
+  background-color: #3a7bc8;
+}
+
+/* DynamicForm.module.css */
+
+/* Base Styles */
+.formContainer {
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  max-width: 160vh;
+  margin: 2rem auto;
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+  overflow: hidden;
+  position: relative;
+  animation: fadeIn 0.5s ease-out;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(20px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Header Styles */
+.formHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1.5rem 2rem;
+  background: linear-gradient(135deg, #7e9bfa, #6e8efb);
+  color: white;
+  position: relative;
+}
+
+.formHeader h2 {
+  margin: 0;
+  font-weight: 600;
+  font-size: 1.5rem;
+}
+
+.closeButton {
+  background: rgba(255, 255, 255, 0.2);
+  border: none;
+  color: white;
+  width: 32px;
+  height: 32px;
+  border-radius: 50%;
+  font-size: 1.2rem;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  transition: all 0.3s ease;
+}
+
+.closeButton:hover {
+  background: rgba(255, 255, 255, 0.3);
+  transform: rotate(90deg);
+}
+
+/* Progress Indicator */
+.progressIndicator {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  margin: 1rem 0;
+}
+
+.progressDot {
+  width: 24px;
+  height: 24px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.3);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: white;
+  font-size: 0.8rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.progressDot.completed {
+  background: #4CAF50;
+}
+
+.progressDot.active {
+  background: white;
+  color: #6e8efb;
+  transform: scale(1.1);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.3);
+}
+
+.separator {
+  flex: 1;
+  height: 2px;
+  background: rgba(255, 255, 255, 0.3);
+  margin: 0 8px;
+  transition: all 0.3s ease;
+}
+
+.separator.completed {
+  background: #4CAF50;
+}
+
+/* Form Content */
+.form {
+  padding: 2rem;
+}
+
+.section {
+  margin-bottom: 2rem;
+  animation: slideIn 0.4s ease-out;
+  margin-left: 4vh;
+  margin-right: 10vh;
+}
+
+@keyframes slideIn {
+  from { opacity: 0; transform: translateX(20px); }
+  to { opacity: 1; transform: translateX(0); }
+}
+
+.sectionTitle {
+  color: #444;
+  font-size: 1.3rem;
+  margin-bottom: 1.5rem;
+  padding-bottom: 0.5rem;
+  border-bottom: 2px solid #f0f0f0;
+}
+
+.fieldsGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 1.5rem;
+}
+
+.formGroup {
+  margin-bottom: 1rem;
+}
+
+.fieldLabel {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: #555;
+  font-size: 0.95rem;
+}
+
+.required {
+  color: #ff4444;
+  margin-left: 4px;
+}
+
+/* Input Styles */
+.textInput,
+.dropdown {
+  width: 100%;
+  padding: 0.8rem 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-size: 0.95rem;
+  transition: all 0.3s ease;
+  background: #f9f9f9;
+}
+
+.textInput:focus,
+.dropdown:focus {
+  outline: none;
+  border-color: #a777e3;
+  box-shadow: 0 0 0 3px rgba(167, 119, 227, 0.2);
+  background: white;
+}
+
+/* File Input */
+.fileInput {
+  width: 100%;
+  padding: 0.5rem;
+  border: 1px dashed #ccc;
+  border-radius: 8px;
+  background: #f9f9f9;
+  transition: all 0.3s ease;
+}
+
+.fileInput:hover {
+  border-color: #a777e3;
+  background: rgba(167, 119, 227, 0.05);
+}
+
+.fileInput::file-selector-button {
+  background: #f0f0f0;
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 4px;
+  margin-right: 1rem;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.fileInput::file-selector-button:hover {
+  background: #e0e0e0;
+}
+
+/* Radio Group */
+.radioGroup {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+}
+
+.radioOption {
+  display: flex;
+  align-items: center;
+  cursor: pointer;
+  padding: 0.5rem;
+  border-radius: 6px;
+  transition: all 0.2s ease;
+}
+
+.radioOption:hover {
+  background: #f5f5f5;
+}
+
+.radioOption input {
+  margin-right: 0.75rem;
+  accent-color: #6e8efb;
+}
+
+/* Error Styling */
+.errorText {
+  color: #ff4444;
+  font-size: 0.85rem;
+  margin-top: 0.5rem;
+  display: flex;
+  align-items: center;
+  gap: 0.3rem;
+}
+
+/* Button Styles */
+.navigationButtons {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 2rem;
+  padding-top: 1.5rem;
+  border-top: 1px solid #eee;
+}
+
+.previousButton,
+.nextButton,
+.submitButton,
+.cancelButton {
+  padding: 0.8rem 1.5rem;
+  border: none;
+  border-radius: 8px;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 0.95rem;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 0.5rem;
+}
+
+.previousButton {
+  background: #f0f0f0;
+  color: #555;
+  margin-left: 2vh;
+  margin-bottom: 1vh;
+}
+
+.previousButton:hover {
+  background: #e0e0e0;
+}
+
+.nextButton,
+.submitButton {
+  background: linear-gradient(135deg, #6e8efb, #a777e3);
+  color: white;
+  box-shadow: 0 4px 6px rgba(110, 142, 251, 0.2);
+  margin-bottom: 1vh;
+}
+
+.nextButton:hover,
+.submitButton:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 6px 12px rgba(110, 142, 251, 0.3);
+}
+
+.cancelButton {
+  background: transparent;
+  color: #ff4444;
+  border: 1px solid #ffcccc;
+  margin-left: 2vh;
+  margin-bottom: 1vh;
+}
+
+.cancelButton:hover {
+  background: #ffeeee;
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .formContainer {
+    margin: 1rem;
+    border-radius: 8px;
+  }
+  
+  .formHeader {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 1rem;
+  }
+  
+  .progressIndicator {
+    margin: 0.5rem 0;
+  }
+  
+  .form {
+    padding: 1rem;
+  }
+  
+  .fieldsGrid {
+    grid-template-columns: 1fr;
+  }
+  
+  .navigationButtons {
+    flex-direction: column-reverse;
+    gap: 0.75rem;
+  }
+  
+  .previousButton,
+  .nextButton,
+  .submitButton,
+  .cancelButton {
+    width: 100%;
+  }
+}
+
+/* Animation for section transitions */
+.section-enter {
+  opacity: 0;
+  transform: translateX(20px);
+}
+
+.section-enter-active {
+  opacity: 1;
+  transform: translateX(0);
+  transition: all 0.4s ease;
+}
+
+.section-exit {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.section-exit-active {
+  opacity: 0;
+  transform: translateX(-20px);
+  transition: all 0.4s ease;
+}
+
+.dialogoverlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.5);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  z-index: 1000;
+  }
+  
+  .dialogcontainer {
+  background-color: white;
+  padding: 20px;
+  border-radius: 8px;
+  width: 400px;
+  box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+  }
+  
+  .dialogheader {
+  margin-bottom: 20px;
+  }
+
+  .dialogcontent {
+  margin-bottom: 20px;
+  }
+  
+  .formgroup {
+  margin-bottom: 15px;
+  }
+  
+  .formgroup label {
+  display: block;
+  margin-bottom: 5px;
+  font-weight: 500;
+  }
+  
+  .formgroup input {
+  width: 100%;
+  padding: 8px;
+  border: 1px solid #ddd;
+  border-radius: 4px;
+  }
+  
+  .dialogfooter {
+  display: flex;
+  justify-content: flex-end;
+  gap: 10px;
+  }
+  .e-btn {
+  padding: 6px 12px;
+  }
+  .e-primary {
+  background-color: #007bff;
+  color: white;
+  }
+  /* Toast css */
+  .enlargedtoast {
+    animation: 
+      toast-enter 0.3s ease-out,
+      toast-exit 0.3s ease-in 2.7s forwards;
+  }
+
+  @keyframes toast-enter {
+    from { transform: translateY(20px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes toast-exit {
+    from { transform: translateY(0); opacity: 1; }
+    to { transform: translateY(-20px); opacity: 0; }
+  }
+  /*----------*/
+
+  
